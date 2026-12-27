@@ -429,6 +429,8 @@ Responsabilidades:
 5. Favoritos, progreso y ajustes se guardan solo en el dispositivo.
 
 > **Nota de implementación (diciembre de 2026):** el prototipo ya está construido en `app/` (Kotlin + Jetpack Compose, Media3, Coil, DataStore, kotlinx.serialization). Ver `docs/DESARROLLO.md`. El contenido actual tiene 120 palabras en español e inglés, imágenes Twemoji provisionales y audio sintético ES/EN; el quechua y su audio están pendientes de validación, por lo que todas las entradas siguen en `borrador` y `node tools/validate-content.mjs --release` falla deliberadamente.
+>
+> **Rediseño visual y de juegos (implementado y verificado en BlueStacks):** fondo animado global con sol/nubes (día) y luna/estrellas (noche), pantalla de inicio tipo home, barra inferior con Inicio/Diccionario/Juegos/Ajustes, tema Automático/Día/Noche persistido en DataStore y pestaña de Juegos con 4 minijuegos (Escucha y encuentra, Adivina la palabra, Memoria y El intruso). Los minijuegos nuevos usan solo español e inglés mientras el quechua siga pendiente.
 
 ### 5.4 Pruebas y calidad
 

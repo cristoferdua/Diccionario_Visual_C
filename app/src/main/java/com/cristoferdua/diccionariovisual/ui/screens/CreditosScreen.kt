@@ -15,6 +15,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.cristoferdua.diccionariovisual.ui.components.BarraSuperior
@@ -23,7 +24,7 @@ import com.cristoferdua.diccionariovisual.ui.components.TarjetaInfo
 @Composable
 fun CreditosScreen(onVolver: () -> Unit) {
     Scaffold(
-        containerColor = MaterialTheme.colorScheme.background,
+        containerColor = Color.Transparent,
         topBar = { BarraSuperior(titulo = "Créditos y licencias", onVolver = onVolver) },
     ) { padding ->
         Column(

@@ -17,6 +17,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.cristoferdua.diccionariovisual.data.Lexicon
 import com.cristoferdua.diccionariovisual.data.categoriaPorId
@@ -39,7 +40,7 @@ fun FavoritosScreen(
     }
 
     Scaffold(
-        containerColor = MaterialTheme.colorScheme.background,
+        containerColor = Color.Transparent,
         topBar = { BarraSuperior(titulo = "Favoritos", onVolver = onVolver) },
     ) { padding ->
         if (favoritas.isEmpty()) {

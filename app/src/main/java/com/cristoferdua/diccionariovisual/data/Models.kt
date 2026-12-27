@@ -53,6 +53,17 @@ data class AltSet(
     val qu: String = "",
 )
 
+enum class ModoTema(val clave: String, val etiqueta: String) {
+    SISTEMA("sistema", "Automático"),
+    CLARO("claro", "Día"),
+    OSCURO("oscuro", "Noche");
+
+    companion object {
+        fun desdeClave(clave: String?): ModoTema =
+            entries.firstOrNull { it.clave == clave } ?: SISTEMA
+    }
+}
+
 enum class Idioma(val etiqueta: String, val nombre: String) {
     ES("ES", "Español"),
     QU("QU", "Quechua"),

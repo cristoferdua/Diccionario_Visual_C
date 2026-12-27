@@ -7,9 +7,13 @@ import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.cristoferdua.diccionariovisual.ui.AppViewModel
 import com.cristoferdua.diccionariovisual.ui.DiccionarioVisualApp
 import com.cristoferdua.diccionariovisual.ui.theme.DiccionarioTheme
+import com.cristoferdua.diccionariovisual.ui.theme.esTemaOscuro
 
 class MainActivity : ComponentActivity() {
 
@@ -22,7 +26,25 @@ class MainActivity : ComponentActivity() {
             navigationBarStyle = SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT),
         )
         setContent {
-            DiccionarioTheme {
+            val estado by viewModel.uiState.collectAsStateWithLifecycle()
+            val oscuro = esTemaOscuro(estado.modoTema)
+
+            LaunchedEffect(oscuro) {
+                enableEdgeToEdge(
+                    statusBarStyle = if (oscuro) {
+                        SystemBarStyle.dark(Color.TRANSPARENT)
+                    } else {
+                        SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
+                    },
+                    navigationBarStyle = if (oscuro) {
+                        SystemBarStyle.dark(Color.TRANSPARENT)
+                    } else {
+                        SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
+                    },
+                )
+            }
+
+            DiccionarioTheme(darkTheme = oscuro) {
                 DiccionarioVisualApp(viewModel = viewModel)
             }
         }

@@ -29,6 +29,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.unit.dp
 import com.cristoferdua.diccionariovisual.data.Lexicon
@@ -52,7 +53,7 @@ fun BuscarScreen(
     val focusManager = LocalFocusManager.current
 
     Scaffold(
-        containerColor = MaterialTheme.colorScheme.background,
+        containerColor = Color.Transparent,
         topBar = { BarraSuperior(titulo = "Buscar", onVolver = onVolver) },
     ) { padding ->
         Column(

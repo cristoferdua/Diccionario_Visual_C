@@ -1,6 +1,6 @@
 # Guía de desarrollo — Diccionario Visual
 
-Estado: **prototipo funcional 0.1.0 (piloto)**. La app compila, tiene 120 palabras en español e inglés, imágenes, audio sintético en español e inglés, y toda la interfaz de navegación, búsqueda, juego, favoritos, progreso y ajustes. El quechua y su audio están pendientes de validación.
+Estado: **prototipo funcional 0.1.0 (piloto) con rediseño visual y de juegos**. La app compila, pasan las pruebas unitarias (23), tiene 120 palabras en español e inglés, imágenes, audio sintético en español e inglés, y toda la interfaz de navegación, búsqueda, juegos, favoritos, progreso y ajustes. El quechua y su audio están pendientes de validación. Verifiqué el APK en BlueStacks (Inicio, Diccionario, Juegos, Ajustes, categorías, palabras, y los minijuegos).
 
 ## 1. Requisitos
 
@@ -40,16 +40,19 @@ adb install -r app\build\outputs\apk\debug\app-debug.apk
 
 La app se llama **Diccionario Visual**. No pide ningún permiso, incluido internet. Se puede usar en modo avión.
 
-## 4. Qué hace la versión 0.1.0
+## 4. Qué hace la versión 0.1.0 (con rediseño)
 
-- Inicio con 12 categorías y progreso local.
+- Fondo animado global con `Canvas`: de día sol con rayos giratorios, halo y nubes a varias velocidades; de noche luna creciente con resplandor, 90 estrellas titilantes, estrella fugaz y nubes tenues. Respeta el tema claro/oscuro.
+- Pantalla de inicio tipo home: saludo, tarjeta principal, accesos rápidos (Buscar y Favoritos), progreso, carrusel de categorías y banner de juegos.
+- Barra inferior flotante con 4 pestañas: Inicio, Diccionario, Juegos y Ajustes. Las pantallas de detalle (categoría, palabra, juegos, buscar, favoritos, créditos) ocupan toda la pantalla con su propia barra superior.
+- Pestaña Diccionario con buscador y las 12 categorías en cuadrícula con progreso.
+- Pestaña Juegos con 4 minijuegos: «Escucha y encuentra» (audio → imagen), «Adivina la palabra» (imagen → palabra entre 4 opciones), «Memoria» (4 parejas de imágenes) y «El intruso» (3 imágenes de una categoría y 1 de otra).
 - Categoría con 10 palabras (imagen, español, inglés).
 - Detalle de palabra con imagen grande y tarjetas de español, quechua e inglés.
 - Audio local en español e inglés (WAV sintético temporal). En quechua se muestra "Pendiente de validación" y el botón está deshabilitado.
 - Búsqueda local tolerante a mayúsculas y tildes en español e inglés; quechua vacío hasta validar.
-- Juego "Escucha y encuentra" en español e inglés: audio de la palabra, 4 imágenes de la misma categoría, reintentos sin penalización, sin cronómetro.
 - Favoritos y progreso guardados con DataStore.
-- Ajustes: activar/desactivar sonido, reiniciar progreso con confirmación, créditos y privacidad.
+- Ajustes: tema Automático/Día/Noche, activar/desactivar sonido, reiniciar progreso con confirmación, créditos y privacidad. El botón del cielo en Inicio alterna día/noche.
 - Sin anuncios, sin cuentas, sin internet, sin analítica, sin permisos.
 
 ## 5. Arquitectura
@@ -59,26 +62,29 @@ app/src/main/java/com/cristoferdua/diccionariovisual/
   DiccionarioApp.kt          # Application + ImageLoader de Coil con soporte SVG
   MainActivity.kt            # edge-to-edge + Compose
   data/
-    Models.kt                # Lexicon, Categoria, Palabra, Idioma
+    Models.kt                # Lexicon, Categoria, Palabra, Idioma, ModoTema
     ContentRepository.kt     # lee assets/lexicon.json
-    PreferencesRepository.kt # DataStore: favoritos, vistas, sonido
+    PreferencesRepository.kt # DataStore: favoritos, vistas, sonido y modo de tema
   audio/AudioPlayer.kt       # Media3 ExoPlayer para assets/audio/*.wav
   domain/SearchAndQuiz.kt    # Buscador y QuizGenerator (lógica pura, con tests)
+  domain/Games.kt            # VisualQuizGenerator, IntrusoGenerator, MemoriaGenerator
   ui/
     AppViewModel.kt          # estado UI combinando contenido + DataStore + audio
-    DiccionarioVisualApp.kt  # NavHost, rutas, snackbar, estados de carga/error
-    theme/                   # paleta, tipografía, formas
-    components/              # BarraSuperior, BotonAudio, tarjetas, estados vacíos
-    screens/                 # Inicio, Categoría, Palabra, Buscar, Juego, Favoritos, Ajustes, Créditos
+    DiccionarioVisualApp.kt  # cielo animado, NavHost, barra inferior, rutas, snackbar
+    theme/                   # paleta clara/oscura, tipografía, formas
+    components/              # CieloAnimado, BarraNavegacion, BarraSuperior, BotonAudio, tarjetas, estados vacíos
+    screens/                 # Inicio (home), Diccionario, Juegos, Juego*, Categoría, Palabra, Buscar, Favoritos, Ajustes, Créditos
 content/                     # fuente editable y assets empaquetados (ver content/README.md)
 tools/validate-content.mjs   # validador de estructura y assets
-app/src/test/...             # pruebas JUnit de búsqueda y generación de rondas
+app/src/test/...             # pruebas JUnit de búsqueda, quiz y minijuegos
 ```
 
 Decisiones:
 
 - **Sin servidor:** el contenido viaja dentro del APK; los datos de uso no salen del dispositivo.
-- **Almacenamiento local:** `DataStore Preferences` para tres claves (favoritos, vistas, sonido). No hay base de datos relacional.
+- **Almacenamiento local:** `DataStore Preferences` para cuatro claves (favoritos, vistas, sonido y modo de tema). No hay base de datos relacional.
+- **Fondo animado:** `CieloAnimado` usa `Canvas` + `rememberInfiniteTransition` (sin recursos externos). El tema oscuro se resuelve con `ModoTema` (Automático/Día/Noche) y `Theme.kt` define paletas clara y oscura.
+- **Juegos:** la lógica de generación de rondas es pura y testeable (`SearchAndQuiz.kt` y `Games.kt`); solo se habilitan idiomas con texto (y audio en «Escucha y encuentra»). En «Escucha y encuentra» las opciones no revelan la palabra en `contentDescription`; en «Adivina la palabra» la imagen usa una descripción neutra.
 - **Audio:** un único `ExoPlayer` en el ViewModel; se detiene al salir de la pantalla y en `onStop`.
 - **Contenido:** la carpeta `content/` se agrega como `assets` en Gradle. No hay que copiar archivos a `app/src/main/assets`.
 - **Imágenes:** SVG de Twemoji cargados desde assets con Coil + `SvgDecoder`; nada se descarga en tiempo de ejecución.

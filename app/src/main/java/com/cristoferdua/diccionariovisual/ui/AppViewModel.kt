@@ -6,7 +6,9 @@ import androidx.lifecycle.viewModelScope
 import com.cristoferdua.diccionariovisual.audio.AudioPlayer
 import com.cristoferdua.diccionariovisual.data.ContentRepository
 import com.cristoferdua.diccionariovisual.data.Lexicon
+import com.cristoferdua.diccionariovisual.data.ModoTema
 import com.cristoferdua.diccionariovisual.data.PreferencesRepository
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -27,7 +29,15 @@ data class AppUiState(
     val favoritos: Set<String> = emptySet(),
     val vistas: Set<String> = emptySet(),
     val sonidoActivo: Boolean = true,
+    val modoTema: ModoTema = ModoTema.SISTEMA,
     val mensaje: String? = null,
+)
+
+private data class PreferenciasUi(
+    val favoritos: Set<String> = emptySet(),
+    val vistas: Set<String> = emptySet(),
+    val sonidoActivo: Boolean = true,
+    val modoTema: ModoTema = ModoTema.SISTEMA,
 )
 
 class AppViewModel(application: Application) : AndroidViewModel(application) {
@@ -39,37 +49,52 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
     private val estadoContenido = MutableStateFlow<EstadoContenido>(EstadoContenido.Cargando)
     private val mensaje = MutableStateFlow<String?>(null)
 
-    val uiState: StateFlow<AppUiState> = combine(
-        estadoContenido,
+    private val preferenciasUi: Flow<PreferenciasUi> = combine(
         preferencias.favoritos,
         preferencias.vistas,
         preferencias.sonidoActivo,
+        preferencias.modoTema,
+    ) { favoritos, vistas, sonido, tema ->
+        PreferenciasUi(
+            favoritos = favoritos,
+            vistas = vistas,
+            sonidoActivo = sonido,
+            modoTema = tema,
+        )
+    }
+
+    val uiState: StateFlow<AppUiState> = combine(
+        estadoContenido,
+        preferenciasUi,
         mensaje,
-    ) { contenido, favoritos, vistas, sonido, textoMensaje ->
+    ) { contenido, prefs, textoMensaje ->
         when (contenido) {
             EstadoContenido.Cargando -> AppUiState(
                 cargando = true,
-                favoritos = favoritos,
-                vistas = vistas,
-                sonidoActivo = sonido,
+                favoritos = prefs.favoritos,
+                vistas = prefs.vistas,
+                sonidoActivo = prefs.sonidoActivo,
+                modoTema = prefs.modoTema,
                 mensaje = textoMensaje,
             )
 
             is EstadoContenido.Error -> AppUiState(
                 cargando = false,
                 error = contenido.detalle,
-                favoritos = favoritos,
-                vistas = vistas,
-                sonidoActivo = sonido,
+                favoritos = prefs.favoritos,
+                vistas = prefs.vistas,
+                sonidoActivo = prefs.sonidoActivo,
+                modoTema = prefs.modoTema,
                 mensaje = textoMensaje,
             )
 
             is EstadoContenido.Listo -> AppUiState(
                 cargando = false,
                 lexicon = contenido.lexicon,
-                favoritos = favoritos,
-                vistas = vistas,
-                sonidoActivo = sonido,
+                favoritos = prefs.favoritos,
+                vistas = prefs.vistas,
+                sonidoActivo = prefs.sonidoActivo,
+                modoTema = prefs.modoTema,
                 mensaje = textoMensaje,
             )
         }
@@ -110,6 +135,10 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
     fun cambiarSonido(activo: Boolean) {
         if (!activo) reproductor.detener()
         viewModelScope.launch { preferencias.cambiarSonido(activo) }
+    }
+
+    fun cambiarTema(modo: ModoTema) {
+        viewModelScope.launch { preferencias.cambiarTema(modo) }
     }
 
     fun reiniciarProgreso() {

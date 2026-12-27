@@ -125,7 +125,7 @@ fun JuegoScreen(
     }
 
     Scaffold(
-        containerColor = MaterialTheme.colorScheme.background,
+        containerColor = Color.Transparent,
         topBar = { BarraSuperior(titulo = "Escucha y encuentra", onVolver = onVolver) },
     ) { padding ->
         Column(

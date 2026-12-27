@@ -7,13 +7,16 @@ Aplicación Android **offline** de diccionario visual para niños de 4 a 8 años
 - **Guía de desarrollo y estado actual:** [docs/DESARROLLO.md](docs/DESARROLLO.md)
 - **Contenido y licencias:** [content/README.md](content/README.md)
 
-## Estado: prototipo 0.1.0 (piloto)
+## Estado: prototipo 0.1.0 (piloto) con rediseño visual y de juegos
 
 Ya existe la app Android (Kotlin + Jetpack Compose) con:
 
 - 120 palabras en 12 categorías, en español e inglés.
 - Imágenes provisionales Twemoji y audio sintético temporal en español e inglés.
-- Inicio, categorías, tarjeta de palabra, búsqueda, juego «Escucha y encuentra», favoritos, progreso local y ajustes.
+- Fondo animado en toda la app: sol y nubes en movimiento de día; luna, estrellas titilantes y estrella fugaz de noche.
+- Pantalla de inicio tipo home, barra inferior (Inicio, Diccionario, Juegos y Ajustes), categorías, tarjeta de palabra, búsqueda, favoritos y progreso local.
+- 4 minijuegos: «Escucha y encuentra», «Adivina la palabra» (imagen → palabra), «Memoria» (parejas) y «El intruso» (lógica visual).
+- Apariencia automática, día o noche (guardada en el dispositivo).
 - Sin permisos, sin internet, sin anuncios, sin cuentas y sin recopilación de datos.
 
 **Pendiente crítico:** el vocabulario y el audio en quechua no están completados. No se usó traducción automática: deben ser validados por un hablante nativo de la variedad que se decida. Hasta entonces, la app marca el quechua como «Pendiente de validación» y el validador `--release` falla a propósito.
