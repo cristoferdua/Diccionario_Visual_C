@@ -1,0 +1,3104 @@
+{
+  "version": "0.1.0-piloto",
+  "actualizado": "2026-12-27",
+  "categorias": [
+    {
+      "id": "animales",
+      "nombreEs": "Animales",
+      "nombreEn": "Animals",
+      "nombreQu": "",
+      "icono": "images/categories/animales.svg",
+      "color": "#F59E0B"
+    },
+    {
+      "id": "cuerpo-humano",
+      "nombreEs": "Cuerpo humano",
+      "nombreEn": "Human body",
+      "nombreQu": "",
+      "icono": "images/categories/cuerpo-humano.svg",
+      "color": "#EC4899"
+    },
+    {
+      "id": "alimentos",
+      "nombreEs": "Alimentos",
+      "nombreEn": "Food",
+      "nombreQu": "",
+      "icono": "images/categories/alimentos.svg",
+      "color": "#EF4444"
+    },
+    {
+      "id": "casa",
+      "nombreEs": "Casa",
+      "nombreEn": "House",
+      "nombreQu": "",
+      "icono": "images/categories/casa.svg",
+      "color": "#3B82F6"
+    },
+    {
+      "id": "escuela",
+      "nombreEs": "Escuela",
+      "nombreEn": "School",
+      "nombreQu": "",
+      "icono": "images/categories/escuela.svg",
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "naturaleza",
+      "nombreEs": "Naturaleza",
+      "nombreEn": "Nature",
+      "nombreQu": "",
+      "icono": "images/categories/naturaleza.svg",
+      "color": "#22C55E"
+    },
+    {
+      "id": "ropa",
+      "nombreEs": "Ropa",
+      "nombreEn": "Clothing",
+      "nombreQu": "",
+      "icono": "images/categories/ropa.svg",
+      "color": "#14B8A6"
+    },
+    {
+      "id": "transporte",
+      "nombreEs": "Transporte",
+      "nombreEn": "Transport",
+      "nombreQu": "",
+      "icono": "images/categories/transporte.svg",
+      "color": "#F97316"
+    },
+    {
+      "id": "oficios",
+      "nombreEs": "Oficios",
+      "nombreEn": "Jobs",
+      "nombreQu": "",
+      "icono": "images/categories/oficios.svg",
+      "color": "#6366F1"
+    },
+    {
+      "id": "emociones",
+      "nombreEs": "Emociones",
+      "nombreEn": "Emotions",
+      "nombreQu": "",
+      "icono": "images/categories/emociones.svg",
+      "color": "#EAB308"
+    },
+    {
+      "id": "acciones",
+      "nombreEs": "Acciones",
+      "nombreEn": "Actions",
+      "nombreQu": "",
+      "icono": "images/categories/acciones.svg",
+      "color": "#06B6D4"
+    },
+    {
+      "id": "colores-formas",
+      "nombreEs": "Colores y formas",
+      "nombreEn": "Colors and shapes",
+      "nombreQu": "",
+      "icono": "images/categories/colores-formas.svg",
+      "color": "#D946EF"
+    }
+  ],
+  "palabras": [
+    {
+      "id": "ani_001",
+      "categoria": "animales",
+      "es": "perro",
+      "en": "dog",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ani_001.svg",
+      "audio": {
+        "es": "audio/ani_001_es.wav",
+        "en": "audio/ani_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de perro",
+        "en": "Picture of dog",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ani_002",
+      "categoria": "animales",
+      "es": "gato",
+      "en": "cat",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ani_002.svg",
+      "audio": {
+        "es": "audio/ani_002_es.wav",
+        "en": "audio/ani_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de gato",
+        "en": "Picture of cat",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ani_003",
+      "categoria": "animales",
+      "es": "vaca",
+      "en": "cow",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ani_003.svg",
+      "audio": {
+        "es": "audio/ani_003_es.wav",
+        "en": "audio/ani_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de vaca",
+        "en": "Picture of cow",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ani_004",
+      "categoria": "animales",
+      "es": "caballo",
+      "en": "horse",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ani_004.svg",
+      "audio": {
+        "es": "audio/ani_004_es.wav",
+        "en": "audio/ani_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de caballo",
+        "en": "Picture of horse",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ani_005",
+      "categoria": "animales",
+      "es": "oveja",
+      "en": "sheep",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ani_005.svg",
+      "audio": {
+        "es": "audio/ani_005_es.wav",
+        "en": "audio/ani_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de oveja",
+        "en": "Picture of sheep",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ani_006",
+      "categoria": "animales",
+      "es": "cerdo",
+      "en": "pig",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ani_006.svg",
+      "audio": {
+        "es": "audio/ani_006_es.wav",
+        "en": "audio/ani_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de cerdo",
+        "en": "Picture of pig",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ani_007",
+      "categoria": "animales",
+      "es": "gallina",
+      "en": "hen",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ani_007.svg",
+      "audio": {
+        "es": "audio/ani_007_es.wav",
+        "en": "audio/ani_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de gallina",
+        "en": "Picture of hen",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ani_008",
+      "categoria": "animales",
+      "es": "pato",
+      "en": "duck",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ani_008.svg",
+      "audio": {
+        "es": "audio/ani_008_es.wav",
+        "en": "audio/ani_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de pato",
+        "en": "Picture of duck",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ani_009",
+      "categoria": "animales",
+      "es": "pez",
+      "en": "fish",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ani_009.svg",
+      "audio": {
+        "es": "audio/ani_009_es.wav",
+        "en": "audio/ani_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de pez",
+        "en": "Picture of fish",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ani_010",
+      "categoria": "animales",
+      "es": "mariposa",
+      "en": "butterfly",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ani_010.svg",
+      "audio": {
+        "es": "audio/ani_010_es.wav",
+        "en": "audio/ani_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de mariposa",
+        "en": "Picture of butterfly",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cue_001",
+      "categoria": "cuerpo-humano",
+      "es": "mano",
+      "en": "hand",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cue_001.svg",
+      "audio": {
+        "es": "audio/cue_001_es.wav",
+        "en": "audio/cue_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de mano",
+        "en": "Picture of hand",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cue_002",
+      "categoria": "cuerpo-humano",
+      "es": "pie",
+      "en": "foot",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cue_002.svg",
+      "audio": {
+        "es": "audio/cue_002_es.wav",
+        "en": "audio/cue_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de pie",
+        "en": "Picture of foot",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cue_003",
+      "categoria": "cuerpo-humano",
+      "es": "ojo",
+      "en": "eye",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cue_003.svg",
+      "audio": {
+        "es": "audio/cue_003_es.wav",
+        "en": "audio/cue_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de ojo",
+        "en": "Picture of eye",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cue_004",
+      "categoria": "cuerpo-humano",
+      "es": "oreja",
+      "en": "ear",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cue_004.svg",
+      "audio": {
+        "es": "audio/cue_004_es.wav",
+        "en": "audio/cue_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de oreja",
+        "en": "Picture of ear",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cue_005",
+      "categoria": "cuerpo-humano",
+      "es": "boca",
+      "en": "mouth",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cue_005.svg",
+      "audio": {
+        "es": "audio/cue_005_es.wav",
+        "en": "audio/cue_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de boca",
+        "en": "Picture of mouth",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cue_006",
+      "categoria": "cuerpo-humano",
+      "es": "nariz",
+      "en": "nose",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cue_006.svg",
+      "audio": {
+        "es": "audio/cue_006_es.wav",
+        "en": "audio/cue_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de nariz",
+        "en": "Picture of nose",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cue_007",
+      "categoria": "cuerpo-humano",
+      "es": "brazo",
+      "en": "arm",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cue_007.svg",
+      "audio": {
+        "es": "audio/cue_007_es.wav",
+        "en": "audio/cue_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de brazo",
+        "en": "Picture of arm",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cue_008",
+      "categoria": "cuerpo-humano",
+      "es": "pierna",
+      "en": "leg",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cue_008.svg",
+      "audio": {
+        "es": "audio/cue_008_es.wav",
+        "en": "audio/cue_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de pierna",
+        "en": "Picture of leg",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cue_009",
+      "categoria": "cuerpo-humano",
+      "es": "diente",
+      "en": "tooth",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cue_009.svg",
+      "audio": {
+        "es": "audio/cue_009_es.wav",
+        "en": "audio/cue_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de diente",
+        "en": "Picture of tooth",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cue_010",
+      "categoria": "cuerpo-humano",
+      "es": "corazón",
+      "en": "heart",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cue_010.svg",
+      "audio": {
+        "es": "audio/cue_010_es.wav",
+        "en": "audio/cue_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de corazón",
+        "en": "Picture of heart",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ali_001",
+      "categoria": "alimentos",
+      "es": "manzana",
+      "en": "apple",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ali_001.svg",
+      "audio": {
+        "es": "audio/ali_001_es.wav",
+        "en": "audio/ali_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de manzana",
+        "en": "Picture of apple",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ali_002",
+      "categoria": "alimentos",
+      "es": "plátano",
+      "en": "banana",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ali_002.svg",
+      "audio": {
+        "es": "audio/ali_002_es.wav",
+        "en": "audio/ali_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de plátano",
+        "en": "Picture of banana",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ali_003",
+      "categoria": "alimentos",
+      "es": "pan",
+      "en": "bread",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ali_003.svg",
+      "audio": {
+        "es": "audio/ali_003_es.wav",
+        "en": "audio/ali_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de pan",
+        "en": "Picture of bread",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ali_004",
+      "categoria": "alimentos",
+      "es": "leche",
+      "en": "milk",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ali_004.svg",
+      "audio": {
+        "es": "audio/ali_004_es.wav",
+        "en": "audio/ali_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de leche",
+        "en": "Picture of milk",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ali_005",
+      "categoria": "alimentos",
+      "es": "agua",
+      "en": "water",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ali_005.svg",
+      "audio": {
+        "es": "audio/ali_005_es.wav",
+        "en": "audio/ali_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de agua",
+        "en": "Picture of water",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ali_006",
+      "categoria": "alimentos",
+      "es": "huevo",
+      "en": "egg",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ali_006.svg",
+      "audio": {
+        "es": "audio/ali_006_es.wav",
+        "en": "audio/ali_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de huevo",
+        "en": "Picture of egg",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ali_007",
+      "categoria": "alimentos",
+      "es": "queso",
+      "en": "cheese",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ali_007.svg",
+      "audio": {
+        "es": "audio/ali_007_es.wav",
+        "en": "audio/ali_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de queso",
+        "en": "Picture of cheese",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ali_008",
+      "categoria": "alimentos",
+      "es": "papa",
+      "en": "potato",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ali_008.svg",
+      "audio": {
+        "es": "audio/ali_008_es.wav",
+        "en": "audio/ali_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de papa",
+        "en": "Picture of potato",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ali_009",
+      "categoria": "alimentos",
+      "es": "maíz",
+      "en": "corn",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ali_009.svg",
+      "audio": {
+        "es": "audio/ali_009_es.wav",
+        "en": "audio/ali_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de maíz",
+        "en": "Picture of corn",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ali_010",
+      "categoria": "alimentos",
+      "es": "tomate",
+      "en": "tomato",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ali_010.svg",
+      "audio": {
+        "es": "audio/ali_010_es.wav",
+        "en": "audio/ali_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de tomate",
+        "en": "Picture of tomato",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cas_001",
+      "categoria": "casa",
+      "es": "casa",
+      "en": "house",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cas_001.svg",
+      "audio": {
+        "es": "audio/cas_001_es.wav",
+        "en": "audio/cas_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de casa",
+        "en": "Picture of house",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cas_002",
+      "categoria": "casa",
+      "es": "puerta",
+      "en": "door",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cas_002.svg",
+      "audio": {
+        "es": "audio/cas_002_es.wav",
+        "en": "audio/cas_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de puerta",
+        "en": "Picture of door",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cas_003",
+      "categoria": "casa",
+      "es": "ventana",
+      "en": "window",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cas_003.svg",
+      "audio": {
+        "es": "audio/cas_003_es.wav",
+        "en": "audio/cas_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de ventana",
+        "en": "Picture of window",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cas_004",
+      "categoria": "casa",
+      "es": "cama",
+      "en": "bed",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cas_004.svg",
+      "audio": {
+        "es": "audio/cas_004_es.wav",
+        "en": "audio/cas_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de cama",
+        "en": "Picture of bed",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cas_005",
+      "categoria": "casa",
+      "es": "silla",
+      "en": "chair",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cas_005.svg",
+      "audio": {
+        "es": "audio/cas_005_es.wav",
+        "en": "audio/cas_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de silla",
+        "en": "Picture of chair",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cas_006",
+      "categoria": "casa",
+      "es": "baño",
+      "en": "bathroom",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cas_006.svg",
+      "audio": {
+        "es": "audio/cas_006_es.wav",
+        "en": "audio/cas_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de baño",
+        "en": "Picture of bathroom",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cas_007",
+      "categoria": "casa",
+      "es": "jabón",
+      "en": "soap",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cas_007.svg",
+      "audio": {
+        "es": "audio/cas_007_es.wav",
+        "en": "audio/cas_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de jabón",
+        "en": "Picture of soap",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cas_008",
+      "categoria": "casa",
+      "es": "reloj",
+      "en": "clock",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cas_008.svg",
+      "audio": {
+        "es": "audio/cas_008_es.wav",
+        "en": "audio/cas_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de reloj",
+        "en": "Picture of clock",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cas_009",
+      "categoria": "casa",
+      "es": "llave",
+      "en": "key",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cas_009.svg",
+      "audio": {
+        "es": "audio/cas_009_es.wav",
+        "en": "audio/cas_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de llave",
+        "en": "Picture of key",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "cas_010",
+      "categoria": "casa",
+      "es": "foco",
+      "en": "light bulb",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/cas_010.svg",
+      "audio": {
+        "es": "audio/cas_010_es.wav",
+        "en": "audio/cas_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de foco",
+        "en": "Picture of light bulb",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "esc_001",
+      "categoria": "escuela",
+      "es": "escuela",
+      "en": "school",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/esc_001.svg",
+      "audio": {
+        "es": "audio/esc_001_es.wav",
+        "en": "audio/esc_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de escuela",
+        "en": "Picture of school",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "esc_002",
+      "categoria": "escuela",
+      "es": "libro",
+      "en": "book",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/esc_002.svg",
+      "audio": {
+        "es": "audio/esc_002_es.wav",
+        "en": "audio/esc_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de libro",
+        "en": "Picture of book",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "esc_003",
+      "categoria": "escuela",
+      "es": "lápiz",
+      "en": "pencil",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/esc_003.svg",
+      "audio": {
+        "es": "audio/esc_003_es.wav",
+        "en": "audio/esc_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de lápiz",
+        "en": "Picture of pencil",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "esc_004",
+      "categoria": "escuela",
+      "es": "cuaderno",
+      "en": "notebook",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/esc_004.svg",
+      "audio": {
+        "es": "audio/esc_004_es.wav",
+        "en": "audio/esc_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de cuaderno",
+        "en": "Picture of notebook",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "esc_005",
+      "categoria": "escuela",
+      "es": "mochila",
+      "en": "backpack",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/esc_005.svg",
+      "audio": {
+        "es": "audio/esc_005_es.wav",
+        "en": "audio/esc_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de mochila",
+        "en": "Picture of backpack",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "esc_006",
+      "categoria": "escuela",
+      "es": "regla",
+      "en": "ruler",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/esc_006.svg",
+      "audio": {
+        "es": "audio/esc_006_es.wav",
+        "en": "audio/esc_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de regla",
+        "en": "Picture of ruler",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "esc_007",
+      "categoria": "escuela",
+      "es": "tijeras",
+      "en": "scissors",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/esc_007.svg",
+      "audio": {
+        "es": "audio/esc_007_es.wav",
+        "en": "audio/esc_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de tijeras",
+        "en": "Picture of scissors",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "esc_008",
+      "categoria": "escuela",
+      "es": "crayón",
+      "en": "crayon",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/esc_008.svg",
+      "audio": {
+        "es": "audio/esc_008_es.wav",
+        "en": "audio/esc_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de crayón",
+        "en": "Picture of crayon",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "esc_009",
+      "categoria": "escuela",
+      "es": "computadora",
+      "en": "computer",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/esc_009.svg",
+      "audio": {
+        "es": "audio/esc_009_es.wav",
+        "en": "audio/esc_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de computadora",
+        "en": "Picture of computer",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "esc_010",
+      "categoria": "escuela",
+      "es": "mundo",
+      "en": "world",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/esc_010.svg",
+      "audio": {
+        "es": "audio/esc_010_es.wav",
+        "en": "audio/esc_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de mundo",
+        "en": "Picture of world",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "nat_001",
+      "categoria": "naturaleza",
+      "es": "sol",
+      "en": "sun",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/nat_001.svg",
+      "audio": {
+        "es": "audio/nat_001_es.wav",
+        "en": "audio/nat_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de sol",
+        "en": "Picture of sun",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "nat_002",
+      "categoria": "naturaleza",
+      "es": "luna",
+      "en": "moon",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/nat_002.svg",
+      "audio": {
+        "es": "audio/nat_002_es.wav",
+        "en": "audio/nat_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de luna",
+        "en": "Picture of moon",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "nat_003",
+      "categoria": "naturaleza",
+      "es": "estrella",
+      "en": "star",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/nat_003.svg",
+      "audio": {
+        "es": "audio/nat_003_es.wav",
+        "en": "audio/nat_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de estrella",
+        "en": "Picture of star",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "nat_004",
+      "categoria": "naturaleza",
+      "es": "árbol",
+      "en": "tree",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/nat_004.svg",
+      "audio": {
+        "es": "audio/nat_004_es.wav",
+        "en": "audio/nat_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de árbol",
+        "en": "Picture of tree",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "nat_005",
+      "categoria": "naturaleza",
+      "es": "flor",
+      "en": "flower",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/nat_005.svg",
+      "audio": {
+        "es": "audio/nat_005_es.wav",
+        "en": "audio/nat_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de flor",
+        "en": "Picture of flower",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "nat_006",
+      "categoria": "naturaleza",
+      "es": "montaña",
+      "en": "mountain",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/nat_006.svg",
+      "audio": {
+        "es": "audio/nat_006_es.wav",
+        "en": "audio/nat_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de montaña",
+        "en": "Picture of mountain",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "nat_007",
+      "categoria": "naturaleza",
+      "es": "nube",
+      "en": "cloud",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/nat_007.svg",
+      "audio": {
+        "es": "audio/nat_007_es.wav",
+        "en": "audio/nat_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de nube",
+        "en": "Picture of cloud",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "nat_008",
+      "categoria": "naturaleza",
+      "es": "lluvia",
+      "en": "rain",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/nat_008.svg",
+      "audio": {
+        "es": "audio/nat_008_es.wav",
+        "en": "audio/nat_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de lluvia",
+        "en": "Picture of rain",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "nat_009",
+      "categoria": "naturaleza",
+      "es": "mar",
+      "en": "sea",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/nat_009.svg",
+      "audio": {
+        "es": "audio/nat_009_es.wav",
+        "en": "audio/nat_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de mar",
+        "en": "Picture of sea",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "nat_010",
+      "categoria": "naturaleza",
+      "es": "hoja",
+      "en": "leaf",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/nat_010.svg",
+      "audio": {
+        "es": "audio/nat_010_es.wav",
+        "en": "audio/nat_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de hoja",
+        "en": "Picture of leaf",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "rop_001",
+      "categoria": "ropa",
+      "es": "camisa",
+      "en": "shirt",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/rop_001.svg",
+      "audio": {
+        "es": "audio/rop_001_es.wav",
+        "en": "audio/rop_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de camisa",
+        "en": "Picture of shirt",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "rop_002",
+      "categoria": "ropa",
+      "es": "pantalón",
+      "en": "pants",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/rop_002.svg",
+      "audio": {
+        "es": "audio/rop_002_es.wav",
+        "en": "audio/rop_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de pantalón",
+        "en": "Picture of pants",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "rop_003",
+      "categoria": "ropa",
+      "es": "vestido",
+      "en": "dress",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/rop_003.svg",
+      "audio": {
+        "es": "audio/rop_003_es.wav",
+        "en": "audio/rop_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de vestido",
+        "en": "Picture of dress",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "rop_004",
+      "categoria": "ropa",
+      "es": "zapato",
+      "en": "shoe",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/rop_004.svg",
+      "audio": {
+        "es": "audio/rop_004_es.wav",
+        "en": "audio/rop_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de zapato",
+        "en": "Picture of shoe",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "rop_005",
+      "categoria": "ropa",
+      "es": "sombrero",
+      "en": "hat",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/rop_005.svg",
+      "audio": {
+        "es": "audio/rop_005_es.wav",
+        "en": "audio/rop_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de sombrero",
+        "en": "Picture of hat",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "rop_006",
+      "categoria": "ropa",
+      "es": "media",
+      "en": "sock",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/rop_006.svg",
+      "audio": {
+        "es": "audio/rop_006_es.wav",
+        "en": "audio/rop_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de media",
+        "en": "Picture of sock",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "rop_007",
+      "categoria": "ropa",
+      "es": "abrigo",
+      "en": "coat",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/rop_007.svg",
+      "audio": {
+        "es": "audio/rop_007_es.wav",
+        "en": "audio/rop_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de abrigo",
+        "en": "Picture of coat",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "rop_008",
+      "categoria": "ropa",
+      "es": "bufanda",
+      "en": "scarf",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/rop_008.svg",
+      "audio": {
+        "es": "audio/rop_008_es.wav",
+        "en": "audio/rop_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de bufanda",
+        "en": "Picture of scarf",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "rop_009",
+      "categoria": "ropa",
+      "es": "guante",
+      "en": "glove",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/rop_009.svg",
+      "audio": {
+        "es": "audio/rop_009_es.wav",
+        "en": "audio/rop_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de guante",
+        "en": "Picture of glove",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "rop_010",
+      "categoria": "ropa",
+      "es": "gorro",
+      "en": "cap",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/rop_010.svg",
+      "audio": {
+        "es": "audio/rop_010_es.wav",
+        "en": "audio/rop_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de gorro",
+        "en": "Picture of cap",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "tra_001",
+      "categoria": "transporte",
+      "es": "carro",
+      "en": "car",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/tra_001.svg",
+      "audio": {
+        "es": "audio/tra_001_es.wav",
+        "en": "audio/tra_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de carro",
+        "en": "Picture of car",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "tra_002",
+      "categoria": "transporte",
+      "es": "autobús",
+      "en": "bus",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/tra_002.svg",
+      "audio": {
+        "es": "audio/tra_002_es.wav",
+        "en": "audio/tra_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de autobús",
+        "en": "Picture of bus",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "tra_003",
+      "categoria": "transporte",
+      "es": "tren",
+      "en": "train",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/tra_003.svg",
+      "audio": {
+        "es": "audio/tra_003_es.wav",
+        "en": "audio/tra_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de tren",
+        "en": "Picture of train",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "tra_004",
+      "categoria": "transporte",
+      "es": "avión",
+      "en": "airplane",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/tra_004.svg",
+      "audio": {
+        "es": "audio/tra_004_es.wav",
+        "en": "audio/tra_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de avión",
+        "en": "Picture of airplane",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "tra_005",
+      "categoria": "transporte",
+      "es": "bicicleta",
+      "en": "bicycle",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/tra_005.svg",
+      "audio": {
+        "es": "audio/tra_005_es.wav",
+        "en": "audio/tra_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de bicicleta",
+        "en": "Picture of bicycle",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "tra_006",
+      "categoria": "transporte",
+      "es": "moto",
+      "en": "motorcycle",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/tra_006.svg",
+      "audio": {
+        "es": "audio/tra_006_es.wav",
+        "en": "audio/tra_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de moto",
+        "en": "Picture of motorcycle",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "tra_007",
+      "categoria": "transporte",
+      "es": "barco",
+      "en": "ship",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/tra_007.svg",
+      "audio": {
+        "es": "audio/tra_007_es.wav",
+        "en": "audio/tra_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de barco",
+        "en": "Picture of ship",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "tra_008",
+      "categoria": "transporte",
+      "es": "camión",
+      "en": "truck",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/tra_008.svg",
+      "audio": {
+        "es": "audio/tra_008_es.wav",
+        "en": "audio/tra_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de camión",
+        "en": "Picture of truck",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "tra_009",
+      "categoria": "transporte",
+      "es": "taxi",
+      "en": "taxi",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/tra_009.svg",
+      "audio": {
+        "es": "audio/tra_009_es.wav",
+        "en": "audio/tra_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de taxi",
+        "en": "Picture of taxi",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "tra_010",
+      "categoria": "transporte",
+      "es": "helicóptero",
+      "en": "helicopter",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/tra_010.svg",
+      "audio": {
+        "es": "audio/tra_010_es.wav",
+        "en": "audio/tra_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de helicóptero",
+        "en": "Picture of helicopter",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ofi_001",
+      "categoria": "oficios",
+      "es": "doctor",
+      "en": "doctor",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ofi_001.svg",
+      "audio": {
+        "es": "audio/ofi_001_es.wav",
+        "en": "audio/ofi_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de doctor",
+        "en": "Picture of doctor",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ofi_002",
+      "categoria": "oficios",
+      "es": "maestra",
+      "en": "teacher",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ofi_002.svg",
+      "audio": {
+        "es": "audio/ofi_002_es.wav",
+        "en": "audio/ofi_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de maestra",
+        "en": "Picture of teacher",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ofi_003",
+      "categoria": "oficios",
+      "es": "agricultor",
+      "en": "farmer",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ofi_003.svg",
+      "audio": {
+        "es": "audio/ofi_003_es.wav",
+        "en": "audio/ofi_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de agricultor",
+        "en": "Picture of farmer",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ofi_004",
+      "categoria": "oficios",
+      "es": "policía",
+      "en": "police officer",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ofi_004.svg",
+      "audio": {
+        "es": "audio/ofi_004_es.wav",
+        "en": "audio/ofi_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de policía",
+        "en": "Picture of police officer",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ofi_005",
+      "categoria": "oficios",
+      "es": "bombero",
+      "en": "firefighter",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ofi_005.svg",
+      "audio": {
+        "es": "audio/ofi_005_es.wav",
+        "en": "audio/ofi_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de bombero",
+        "en": "Picture of firefighter",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ofi_006",
+      "categoria": "oficios",
+      "es": "cocinero",
+      "en": "cook",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ofi_006.svg",
+      "audio": {
+        "es": "audio/ofi_006_es.wav",
+        "en": "audio/ofi_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de cocinero",
+        "en": "Picture of cook",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ofi_007",
+      "categoria": "oficios",
+      "es": "albañil",
+      "en": "construction worker",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ofi_007.svg",
+      "audio": {
+        "es": "audio/ofi_007_es.wav",
+        "en": "audio/ofi_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de albañil",
+        "en": "Picture of construction worker",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ofi_008",
+      "categoria": "oficios",
+      "es": "mecánico",
+      "en": "mechanic",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ofi_008.svg",
+      "audio": {
+        "es": "audio/ofi_008_es.wav",
+        "en": "audio/ofi_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de mecánico",
+        "en": "Picture of mechanic",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ofi_009",
+      "categoria": "oficios",
+      "es": "piloto",
+      "en": "pilot",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ofi_009.svg",
+      "audio": {
+        "es": "audio/ofi_009_es.wav",
+        "en": "audio/ofi_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de piloto",
+        "en": "Picture of pilot",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "ofi_010",
+      "categoria": "oficios",
+      "es": "programadora",
+      "en": "developer",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/ofi_010.svg",
+      "audio": {
+        "es": "audio/ofi_010_es.wav",
+        "en": "audio/ofi_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de programadora",
+        "en": "Picture of developer",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "emo_001",
+      "categoria": "emociones",
+      "es": "feliz",
+      "en": "happy",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/emo_001.svg",
+      "audio": {
+        "es": "audio/emo_001_es.wav",
+        "en": "audio/emo_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de feliz",
+        "en": "Picture of happy",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "emo_002",
+      "categoria": "emociones",
+      "es": "triste",
+      "en": "sad",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/emo_002.svg",
+      "audio": {
+        "es": "audio/emo_002_es.wav",
+        "en": "audio/emo_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de triste",
+        "en": "Picture of sad",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "emo_003",
+      "categoria": "emociones",
+      "es": "enojado",
+      "en": "angry",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/emo_003.svg",
+      "audio": {
+        "es": "audio/emo_003_es.wav",
+        "en": "audio/emo_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de enojado",
+        "en": "Picture of angry",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "emo_004",
+      "categoria": "emociones",
+      "es": "asustado",
+      "en": "scared",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/emo_004.svg",
+      "audio": {
+        "es": "audio/emo_004_es.wav",
+        "en": "audio/emo_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de asustado",
+        "en": "Picture of scared",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "emo_005",
+      "categoria": "emociones",
+      "es": "sorprendido",
+      "en": "surprised",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/emo_005.svg",
+      "audio": {
+        "es": "audio/emo_005_es.wav",
+        "en": "audio/emo_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de sorprendido",
+        "en": "Picture of surprised",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "emo_006",
+      "categoria": "emociones",
+      "es": "cansado",
+      "en": "tired",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/emo_006.svg",
+      "audio": {
+        "es": "audio/emo_006_es.wav",
+        "en": "audio/emo_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de cansado",
+        "en": "Picture of tired",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "emo_007",
+      "categoria": "emociones",
+      "es": "pensativo",
+      "en": "thoughtful",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/emo_007.svg",
+      "audio": {
+        "es": "audio/emo_007_es.wav",
+        "en": "audio/emo_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de pensativo",
+        "en": "Picture of thoughtful",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "emo_008",
+      "categoria": "emociones",
+      "es": "tranquilo",
+      "en": "calm",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/emo_008.svg",
+      "audio": {
+        "es": "audio/emo_008_es.wav",
+        "en": "audio/emo_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de tranquilo",
+        "en": "Picture of calm",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "emo_009",
+      "categoria": "emociones",
+      "es": "emocionado",
+      "en": "excited",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/emo_009.svg",
+      "audio": {
+        "es": "audio/emo_009_es.wav",
+        "en": "audio/emo_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de emocionado",
+        "en": "Picture of excited",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "emo_010",
+      "categoria": "emociones",
+      "es": "llorando",
+      "en": "crying",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/emo_010.svg",
+      "audio": {
+        "es": "audio/emo_010_es.wav",
+        "en": "audio/emo_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de llorando",
+        "en": "Picture of crying",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "acc_001",
+      "categoria": "acciones",
+      "es": "correr",
+      "en": "run",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/acc_001.svg",
+      "audio": {
+        "es": "audio/acc_001_es.wav",
+        "en": "audio/acc_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de correr",
+        "en": "Picture of run",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "acc_002",
+      "categoria": "acciones",
+      "es": "caminar",
+      "en": "walk",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/acc_002.svg",
+      "audio": {
+        "es": "audio/acc_002_es.wav",
+        "en": "audio/acc_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de caminar",
+        "en": "Picture of walk",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "acc_003",
+      "categoria": "acciones",
+      "es": "comer",
+      "en": "eat",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/acc_003.svg",
+      "audio": {
+        "es": "audio/acc_003_es.wav",
+        "en": "audio/acc_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de comer",
+        "en": "Picture of eat",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "acc_004",
+      "categoria": "acciones",
+      "es": "beber",
+      "en": "drink",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/acc_004.svg",
+      "audio": {
+        "es": "audio/acc_004_es.wav",
+        "en": "audio/acc_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de beber",
+        "en": "Picture of drink",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "acc_005",
+      "categoria": "acciones",
+      "es": "dormir",
+      "en": "sleep",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/acc_005.svg",
+      "audio": {
+        "es": "audio/acc_005_es.wav",
+        "en": "audio/acc_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de dormir",
+        "en": "Picture of sleep",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "acc_006",
+      "categoria": "acciones",
+      "es": "leer",
+      "en": "read",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/acc_006.svg",
+      "audio": {
+        "es": "audio/acc_006_es.wav",
+        "en": "audio/acc_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de leer",
+        "en": "Picture of read",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "acc_007",
+      "categoria": "acciones",
+      "es": "escribir",
+      "en": "write",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/acc_007.svg",
+      "audio": {
+        "es": "audio/acc_007_es.wav",
+        "en": "audio/acc_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de escribir",
+        "en": "Picture of write",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "acc_008",
+      "categoria": "acciones",
+      "es": "nadar",
+      "en": "swim",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/acc_008.svg",
+      "audio": {
+        "es": "audio/acc_008_es.wav",
+        "en": "audio/acc_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de nadar",
+        "en": "Picture of swim",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "acc_009",
+      "categoria": "acciones",
+      "es": "cantar",
+      "en": "sing",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/acc_009.svg",
+      "audio": {
+        "es": "audio/acc_009_es.wav",
+        "en": "audio/acc_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de cantar",
+        "en": "Picture of sing",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "acc_010",
+      "categoria": "acciones",
+      "es": "bailar",
+      "en": "dance",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/acc_010.svg",
+      "audio": {
+        "es": "audio/acc_010_es.wav",
+        "en": "audio/acc_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de bailar",
+        "en": "Picture of dance",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "col_001",
+      "categoria": "colores-formas",
+      "es": "rojo",
+      "en": "red",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/col_001.svg",
+      "audio": {
+        "es": "audio/col_001_es.wav",
+        "en": "audio/col_001_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de rojo",
+        "en": "Picture of red",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "col_002",
+      "categoria": "colores-formas",
+      "es": "azul",
+      "en": "blue",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/col_002.svg",
+      "audio": {
+        "es": "audio/col_002_es.wav",
+        "en": "audio/col_002_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de azul",
+        "en": "Picture of blue",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "col_003",
+      "categoria": "colores-formas",
+      "es": "verde",
+      "en": "green",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/col_003.svg",
+      "audio": {
+        "es": "audio/col_003_es.wav",
+        "en": "audio/col_003_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de verde",
+        "en": "Picture of green",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "col_004",
+      "categoria": "colores-formas",
+      "es": "amarillo",
+      "en": "yellow",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/col_004.svg",
+      "audio": {
+        "es": "audio/col_004_es.wav",
+        "en": "audio/col_004_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de amarillo",
+        "en": "Picture of yellow",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "col_005",
+      "categoria": "colores-formas",
+      "es": "morado",
+      "en": "purple",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/col_005.svg",
+      "audio": {
+        "es": "audio/col_005_es.wav",
+        "en": "audio/col_005_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de morado",
+        "en": "Picture of purple",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "col_006",
+      "categoria": "colores-formas",
+      "es": "naranja",
+      "en": "orange",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/col_006.svg",
+      "audio": {
+        "es": "audio/col_006_es.wav",
+        "en": "audio/col_006_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de naranja",
+        "en": "Picture of orange",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "col_007",
+      "categoria": "colores-formas",
+      "es": "blanco",
+      "en": "white",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/col_007.svg",
+      "audio": {
+        "es": "audio/col_007_es.wav",
+        "en": "audio/col_007_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de blanco",
+        "en": "Picture of white",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "col_008",
+      "categoria": "colores-formas",
+      "es": "negro",
+      "en": "black",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/col_008.svg",
+      "audio": {
+        "es": "audio/col_008_es.wav",
+        "en": "audio/col_008_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de negro",
+        "en": "Picture of black",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "col_009",
+      "categoria": "colores-formas",
+      "es": "triángulo",
+      "en": "triangle",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/col_009.svg",
+      "audio": {
+        "es": "audio/col_009_es.wav",
+        "en": "audio/col_009_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de triángulo",
+        "en": "Picture of triangle",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    },
+    {
+      "id": "col_010",
+      "categoria": "colores-formas",
+      "es": "cuadrado",
+      "en": "square",
+      "qu": "",
+      "variedadQuechua": "",
+      "imagen": "images/col_010.svg",
+      "audio": {
+        "es": "audio/col_010_es.wav",
+        "en": "audio/col_010_en.wav",
+        "qu": ""
+      },
+      "alt": {
+        "es": "Imagen de cuadrado",
+        "en": "Picture of square",
+        "qu": ""
+      },
+      "estado": "borrador",
+      "licenciaImagen": "Twemoji (CC-BY 4.0)",
+      "licenciaAudio": "Temporal: voz sintética del sistema (SAPI). Reemplazar por locución humana.",
+      "validadoPor": "",
+      "fechaValidacion": "",
+      "observaciones": "Falta término y audio en quechua. Audio en español e inglés es sintético temporal."
+    }
+  ]
+}

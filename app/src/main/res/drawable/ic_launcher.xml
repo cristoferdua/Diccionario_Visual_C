@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Fondo circular -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M54,54m-52,0a52,52 0,1 1,104 0a52,52 0,1 1,-104 0" />
+    <!-- Tres puntos: español, quechua, inglés -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M39,25m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#FB7185"
+        android:pathData="M54,21m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M69,25m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <!-- Libro abierto -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,43 Q37,35 52,44 L52,77 Q37,69 22,76 Z" />
+    <path
+        android:fillColor="#FFF7ED"
+        android:pathData="M56,44 Q71,35 86,43 L86,76 Q71,69 56,77 Z" />
+    <path
+        android:fillColor="#FDBA74"
+        android:pathData="M52,44 L56,44 L56,77 L52,77 Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M28,50 Q37,46 46,51 L46,54 Q37,49 28,53 Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M62,51 Q71,46 80,50 L80,53 Q71,49 62,54 Z" />
+</vector>

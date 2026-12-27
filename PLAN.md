@@ -16,7 +16,7 @@
 - **Repositorio:** <https://github.com/cristoferdua/Diccionario_Visual_C>
 - **Rama:** `main`
 - **Carpeta local actual:** `C:\Users\crist\Documents\PROYECTOS\diccionario visual`
-- **Estado actual del repo:** solo documentación (`README.md` y `PLAN.md`). No hay proyecto Android ni contenido todavía.
+- **Estado actual del repo:** prototipo Android 0.1.0 en `app/` y contenido en `content/` (12 categorías, 120 palabras en español e inglés, imágenes Twemoji provisionales y audio ES/EN sintético temporal). El quechua y su audio están pendientes de validación. Ver `docs/DESARROLLO.md` y `content/README.md`.
 - **Remoto configurado:** `origin` apunta al repositorio de GitHub indicado arriba.
 
 Antes de programar o crear contenido en una nueva sesión:
@@ -422,11 +422,13 @@ Responsabilidades:
 
 ### 5.3 Flujo de datos
 
-1. El equipo edita `content/` (CSV/JSON + imágenes + audios).
-2. Un validador comprueba campos obligatorios, IDs únicos, archivos existentes, formato y estado `aprobado`.
-3. Se genera el paquete de contenido que se copia a `assets/content/`.
+1. El equipo edita `content/` (JSON + imágenes + audios).
+2. Un validador (`tools/validate-content.mjs`) comprueba campos obligatorios, IDs únicos, archivos existentes, formato y estado.
+3. Gradle empaqueta la carpeta `content/` como assets de la app; no hay copia manual a `app/src/main/assets`.
 4. La app lee el JSON y las imágenes/audios locales; nunca descarga contenido.
 5. Favoritos, progreso y ajustes se guardan solo en el dispositivo.
+
+> **Nota de implementación (diciembre de 2026):** el prototipo ya está construido en `app/` (Kotlin + Jetpack Compose, Media3, Coil, DataStore, kotlinx.serialization). Ver `docs/DESARROLLO.md`. El contenido actual tiene 120 palabras en español e inglés, imágenes Twemoji provisionales y audio sintético ES/EN; el quechua y su audio están pendientes de validación, por lo que todas las entradas siguen en `borrador` y `node tools/validate-content.mjs --release` falla deliberadamente.
 
 ### 5.4 Pruebas y calidad
 
@@ -642,3 +644,4 @@ Consultadas en diciembre de 2026:
 | Fecha | Cambio |
 |---|---|
 | Diciembre de 2026 | Creación del plan maestro, investigación de requisitos RENACYT y definición del alcance Android. |
+| 27 de diciembre de 2026 | Prototipo Android 0.1.0: 120 palabras ES/EN, Twemoji provisional, audio SAPI temporal, búsqueda, juego, favoritos, progreso, ajustes, validador y CI. Quechua y su audio pendientes de validación. |
